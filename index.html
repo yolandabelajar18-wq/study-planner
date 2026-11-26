@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyFlow — Ruang Rencana Belajar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="app-header">
+            <div>
+                <span class="badge-top">✨ Kelompok Proyek Web</span>
+                <h1>StudyFlow</h1>
+                <p class="subtitle">Ruang rencana belajar & tugas kuliah harianmu</p>
+            </div>
+            <button id="themeToggle" class="theme-btn" title="Ganti Tema">🌙</button>
+        </header>
+
+        <div class="stats-bar">
+            <span id="taskCounter">0 dari 0 tugas selesai</span>
+            <button id="clearCompletedBtn" class="clear-btn">Hapus yang Selesai</button>
+        </div>
+
+        <div class="input-card">
+            <input type="text" id="taskInput" placeholder="Tulis target belajar hari ini...">
+            <div class="input-actions">
+                <select id="categorySelect">
+                    <option value="Basic Coding">💻 Basic Coding</option>
+                    <option value="Pendidikan Bahasa Inggris">📖 Pend. Bahasa Inggris</option>
+                    <option value="Tugas Kelompok">🤝 Tugas Kelompok</option>
+                    <option value="Umum">📌 Umum</option>
+                </select>
+                <button id="addBtn">+ Tambah</button>
+            </div>
+        </div>
+
+        <div class="filter-tabs">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="active">Belum Selesai</button>
+            <button class="filter-btn" data-filter="completed">Selesai</button>
+        </div>
+
+        <ul id="taskList"></ul>
+        <p id="emptyMessage" class="empty-msg">Belum ada target belajar. Yuk mulai tambahkan! 🌱</p>
+
+        <footer class="app-footer">
+            Dibuat oleh <strong>Yolanda Suchesi</strong> &amp; <strong>Juana Taruli</strong>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
